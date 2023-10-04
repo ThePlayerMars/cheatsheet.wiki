@@ -1,6 +1,6 @@
 Welcome to the cheatsheet wiki!
 
-man -> montre le manuel des commandes
+man -> montre le manuel des commandes \n
 sudo -> permet d'exécutée 
 ls -> montre le contenu d'un directory (plusieurs flags dont -a pour lister des contenus cachés , -l pour les afficher sous forme de liste)
 cd -> change de le directory dans lequel on se trouve
